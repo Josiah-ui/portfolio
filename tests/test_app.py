@@ -13,7 +13,7 @@ MAIL_ENV = {
     "SMTP_USERNAME": "sender@example.com",
     "SMTP_PASSWORD": "test-password",
     "MAIL_FROM": "sender@example.com",
-    "CONTACT_EMAIL": "josiahubabughike@gmail.com",
+    "CONTACT_EMAIL": "email@gmail.com",
 }
 
 
