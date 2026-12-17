@@ -1,2 +1,3 @@
 [build]
-publish = "site"
+  command = "echo no build"
+  publish = "site"
